@@ -1,0 +1,348 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>~/harrisonlynch — Harrison Lynch</title>
+    <meta name="description" content="Harrison Lynch — final year MEng Computer Science student at the University of Southampton. Systems, hardware-aware software, and personal projects.">
+    <meta name="theme-color" content="#141312">
+
+    <!-- Open Graph -->
+    <meta property="og:title" content="~/harrisonlynch — Harrison Lynch">
+    <meta property="og:description" content="Final year MEng Computer Science student at the University of Southampton. Systems, hardware-aware software, and personal projects.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://harrisonlyn.ch/">
+
+    <link rel="icon" type="image/svg+xml" href="favicon.svg">
+
+    <!-- Google Fonts: Source Code Pro -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Source+Code+Pro:ital,wght@0,300;0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <a href="#main-content" class="skip-link">Skip to content</a>
+
+    <div class="site-container">
+
+        <!-- ===============================================================
+             HEADER / NAVIGATION BAR
+             =============================================================== -->
+        <header class="site-header">
+            <div class="ascii-rule ascii-rule--top" aria-hidden="true">
+                +====================================================================================================+
+            </div>
+
+            <div class="header-bar">
+                <div>
+                    <a href="#" class="site-title">~/harrisonlynch</a>
+                </div>
+
+                <nav aria-label="Primary Navigation" class="primary-nav">
+                    <a href="#about" class="term-link">[about]</a>
+                    <a href="#projects" class="term-link">[projects]</a>
+                    <a href="#stats" class="term-link">[stats]</a>
+
+                    <span class="nav-divider" aria-hidden="true">|</span>
+
+                    <a href="https://github.com/aech33" target="_blank" rel="noopener noreferrer" aria-label="GitHub Profile" class="term-link">
+                        [github]
+                    </a>
+                    <a href="https://www.linkedin.com/in/harrison-lynch-a93597268/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn Profile" class="term-link">
+                        [linkedin]
+                    </a>
+                </nav>
+            </div>
+
+            <div class="ascii-rule ascii-rule--bottom" aria-hidden="true">
+                +====================================================================================================+
+            </div>
+        </header>
+
+        <main id="main-content" class="main-content">
+
+            <!-- ===============================================================
+                 ABOUT ME SECTION
+                 =============================================================== -->
+            <section id="about" aria-labelledby="about-heading">
+                <h2 id="about-heading" class="section-heading">
+                    <span class="section-bracket">+---[</span> about me <span class="section-bracket">]---+</span>
+                </h2>
+
+                <div class="ascii-frame panel-box about-copy">
+                    <p>
+                        I’m a final year MEng Computer Science student at the University of Southampton with experience in C/C++, Java, and Python, developed mostly through coursework and personal projects. I favour working on things that are genuinely useful to me in the real world.
+                    </p>
+                    <p>
+                        I like working on problems where understanding the hardware is important to optimise performance and timing. I’m always looking to deepen my understanding of how software interacts with hardware.
+                    </p>
+                    <p>
+                        Outside of CS, I captain our university's snooker team, and enjoy bouldering and running.
+                    </p>
+                </div>
+            </section>
+
+            <!-- ===============================================================
+                 PROJECTS SECTION
+                 To use your own screenshot, replace the <svg> inside .screenshot-box with:
+                 <img src="your-screenshot.png" alt="Project screenshot">
+                 =============================================================== -->
+            <section id="projects" aria-labelledby="projects-heading">
+                <h2 id="projects-heading" class="section-heading section-heading--projects">
+                    <span class="section-bracket">+---[</span> projects <span class="section-bracket">]---+</span>
+                </h2>
+
+                <div class="project-list">
+
+                    <!-- ==================== PROJECT 1 ==================== -->
+                    <article class="ascii-frame project-card">
+                        <div class="project-layout">
+
+                            <div class="project-preview">
+                                <div class="terminal-window">
+                                    <div class="terminal-bar">
+                                        <span>chronos-cli</span>
+                                        <span>80x24</span>
+                                    </div>
+                                    <div class="screenshot-box scanlines">
+                                        <svg viewBox="0 0 320 200" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Chronos Task Runner preview">
+                                            <rect width="320" height="200" fill="#100f0e"/>
+                                            <text x="14" y="26" fill="#e05252" font-family="monospace" font-size="11">$ chronos run --pipeline deploy</text>
+                                            <text x="14" y="46" fill="#787268" font-family="monospace" font-size="10">[1/3] Compiling artefacts...   OK (0.42s)</text>
+                                            <text x="14" y="64" fill="#787268" font-family="monospace" font-size="10">[2/3] Running test suite...    OK (1.18s)</text>
+                                            <text x="14" y="82" fill="#c96a6a" font-family="monospace" font-size="10">[3/3] Syncing edge nodes...    ########-- 80%</text>
+                                            <rect x="14" y="102" width="292" height="82" stroke="#36322d" stroke-dasharray="3 3"/>
+                                            <text x="24" y="122" fill="#d8d3c8" font-family="monospace" font-size="10">LATENCY (ms)</text>
+                                            <rect x="24" y="152" width="18" height="20" fill="#e05252" fill-opacity="0.65"/>
+                                            <rect x="50" y="140" width="18" height="32" fill="#e05252" fill-opacity="0.8"/>
+                                            <rect x="76" y="132" width="18" height="40" fill="#e05252"/>
+                                            <rect x="102" y="145" width="18" height="27" fill="#e05252" fill-opacity="0.65"/>
+                                            <rect x="128" y="128" width="18" height="44" fill="#ff7b7b"/>
+                                            <rect x="154" y="148" width="18" height="24" fill="#e05252" fill-opacity="0.65"/>
+                                            <text x="190" y="146" fill="#e05252" font-family="monospace" font-size="10">p99: 14.2ms</text>
+                                            <text x="190" y="162" fill="#787268" font-family="monospace" font-size="10">0 errors</text>
+                                        </svg>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="project-body">
+                                <div>
+                                    <div class="project-header">
+                                        <h3 class="project-title">
+                                            <span class="project-bullet">*</span> Chronos Task Runner
+                                        </h3>
+                                        <span class="project-year">2026</span>
+                                    </div>
+
+                                    <div class="project-tags">
+                                        <span>[Go]</span>
+                                        <span>[CLI]</span>
+                                        <span>[SQLite]</span>
+                                    </div>
+                                </div>
+
+                                <p class="project-desc">
+                                    A lightweight, zero-dependency DAG task runner. Parses YAML workflows and runs parallel jobs with deterministic caching and live terminal metrics.
+                                </p>
+
+                                <div class="project-links">
+                                    <a href="https://github.com/yourusername/chronos" target="_blank" rel="noopener noreferrer" class="term-link">
+                                        [source]
+                                    </a>
+                                    <a href="https://example.com" target="_blank" rel="noopener noreferrer" class="term-link">
+                                        [demo]
+                                    </a>
+                                </div>
+                            </div>
+
+                        </div>
+                    </article>
+
+                    <div class="ascii-divider" aria-hidden="true">--- * ---</div>
+
+                    <!-- ==================== PROJECT 2 ==================== -->
+                    <article class="ascii-frame project-card">
+                        <div class="project-layout">
+
+                            <div class="project-preview">
+                                <div class="terminal-window">
+                                    <div class="terminal-bar">
+                                        <span>astar-visualiser</span>
+                                        <span>grid.map</span>
+                                    </div>
+                                    <div class="screenshot-box scanlines">
+                                        <svg viewBox="0 0 320 200" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Pathfinder Sandbox preview">
+                                            <rect width="320" height="200" fill="#100f0e"/>
+                                            <g stroke="#292622" stroke-width="1">
+                                                <line x1="20" y1="30" x2="300" y2="30"/><line x1="20" y1="60" x2="300" y2="60"/>
+                                                <line x1="20" y1="90" x2="300" y2="90"/><line x1="20" y1="120" x2="300" y2="120"/>
+                                                <line x1="20" y1="150" x2="300" y2="150"/><line x1="20" y1="180" x2="300" y2="180"/>
+                                                <line x1="50" y1="20" x2="50" y2="185"/><line x1="90" y1="20" x2="90" y2="185"/>
+                                                <line x1="130" y1="20" x2="130" y2="185"/><line x1="170" y1="20" x2="170" y2="185"/>
+                                                <line x1="210" y1="20" x2="210" y2="185"/><line x1="250" y1="20" x2="250" y2="185"/>
+                                            </g>
+                                            <rect x="132" y="32" width="36" height="86" fill="#3a352f"/>
+                                            <rect x="212" y="92" width="36" height="86" fill="#3a352f"/>
+                                            <polyline points="35,135 70,135 110,135 110,165 190,165 190,75 270,75"
+                                                      stroke="#e05252" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+                                            <circle cx="35" cy="135" r="6" fill="#c96a6a"/>
+                                            <circle cx="270" cy="75" r="6" fill="#ff7b7b"/>
+                                            <text x="20" y="18" fill="#d8d3c8" font-family="monospace" font-size="10">ALGO: A* | VISITED: 142 | COST: 28</text>
+                                        </svg>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="project-body">
+                                <div>
+                                    <div class="project-header">
+                                        <h3 class="project-title">
+                                            <span class="project-bullet">*</span> Pathfinder Sandbox
+                                        </h3>
+                                        <span class="project-year">2025</span>
+                                    </div>
+
+                                    <div class="project-tags">
+                                        <span>[TypeScript]</span>
+                                        <span>[Canvas]</span>
+                                    </div>
+                                </div>
+
+                                <p class="project-desc">
+                                    An interactive browser visualiser for A*, Dijkstra, and Jump Point Search. Supports custom ASCII grid imports and step-by-step heuristic inspection.
+                                </p>
+
+                                <div class="project-links">
+                                    <a href="https://github.com/yourusername/pathfinder" target="_blank" rel="noopener noreferrer" class="term-link">
+                                        [source]
+                                    </a>
+                                    <a href="https://example.com" target="_blank" rel="noopener noreferrer" class="term-link">
+                                        [demo]
+                                    </a>
+                                </div>
+                            </div>
+
+                        </div>
+                    </article>
+
+                    <div class="ascii-divider" aria-hidden="true">--- * ---</div>
+
+                    <!-- ==================== PROJECT 3 ==================== -->
+                    <article class="ascii-frame project-card">
+                        <div class="project-layout">
+
+                            <div class="project-preview">
+                                <div class="terminal-window">
+                                    <div class="terminal-bar">
+                                        <span>logpulse</span>
+                                        <span>tail -f</span>
+                                    </div>
+                                    <div class="screenshot-box scanlines">
+                                        <svg viewBox="0 0 320 200" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="LogPulse stream parser preview">
+                                            <rect width="320" height="200" fill="#100f0e"/>
+                                            <text x="14" y="26" fill="#c96a6a" font-family="monospace" font-size="10">== STREAMING /var/log/nginx/access.log ==</text>
+                                            <text x="14" y="48" fill="#d8d3c8" font-family="monospace" font-size="10">200 GET  /api/v1/status      12ms</text>
+                                            <text x="14" y="66" fill="#d8d3c8" font-family="monospace" font-size="10">200 POST /api/v1/events      24ms</text>
+                                            <text x="14" y="84" fill="#787268" font-family="monospace" font-size="10">304 GET  /assets/main.js      3ms</text>
+                                            <text x="14" y="102" fill="#ff7b7b" font-family="monospace" font-size="10">429 POST /api/v1/auth        41ms [LIMIT]</text>
+                                            <text x="14" y="120" fill="#d8d3c8" font-family="monospace" font-size="10">200 GET  /healthz             1ms</text>
+                                            <line x1="14" y1="136" x2="306" y2="136" stroke="#36322d" stroke-dasharray="2 2"/>
+                                            <text x="14" y="156" fill="#d8d3c8" font-family="monospace" font-size="10">REQ/SEC: 412.8   |   2xx: 99.4%</text>
+                                            <text x="14" y="174" fill="#e05252" font-family="monospace" font-size="10">[FILTER: active] [EXPORT: json]</text>
+                                        </svg>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="project-body">
+                                <div>
+                                    <div class="project-header">
+                                        <h3 class="project-title">
+                                            <span class="project-bullet">*</span> LogPulse Stream Analyser
+                                        </h3>
+                                        <span class="project-year">2025</span>
+                                    </div>
+
+                                    <div class="project-tags">
+                                        <span>[Python]</span>
+                                        <span>[Rust]</span>
+                                    </div>
+                                </div>
+
+                                <p class="project-desc">
+                                    A structured log parser capable of ingesting over 250k lines per second, featuring instant query filtering and spike alerts over SSH.
+                                </p>
+
+                                <div class="project-links">
+                                    <a href="https://github.com/yourusername/logpulse" target="_blank" rel="noopener noreferrer" class="term-link">
+                                        [source]
+                                    </a>
+                                </div>
+                            </div>
+
+                        </div>
+                    </article>
+
+                </div>
+            </section>
+
+            <!-- ===============================================================
+                 STATS SECTION
+                 =============================================================== -->
+            <section id="stats" aria-labelledby="stats-heading">
+                <h2 id="stats-heading" class="section-heading">
+                    <span class="section-bracket">+---[</span> stats <span class="section-bracket">]---+</span>
+                </h2>
+
+                <div class="ascii-frame panel-box">
+                    <ul class="stats-list">
+                        <li class="stat-row">
+                            <span class="stat-label">fastest parkrun</span>
+                            <span class="stat-leader" aria-hidden="true"></span>
+                            <span class="stat-value stat-value--accent">23:14</span>
+                        </li>
+                        <li class="stat-row">
+                            <span class="stat-label">average parkrun</span>
+                            <span class="stat-leader" aria-hidden="true"></span>
+                            <span class="stat-value stat-value--accent">25:15</span>
+                        </li>
+                        <li class="stat-row">
+                            <span class="stat-label">most played artist</span>
+                            <span class="stat-leader" aria-hidden="true"></span>
+                            <span class="stat-value stat-value--bright">Radiohead</span>
+                        </li>
+                        <li class="stat-row">
+                            <span class="stat-label">highest snooker break</span>
+                            <span class="stat-leader" aria-hidden="true"></span>
+                            <span class="stat-value stat-value--accent">42</span>
+                        </li>
+                        <li class="stat-row">
+                            <span class="stat-label">advent of code stars collected</span>
+                            <span class="stat-leader" aria-hidden="true"></span>
+                            <span class="stat-value stat-value--bright">172*</span>
+                        </li>
+                    </ul>
+                </div>
+            </section>
+
+        </main>
+
+        <!-- ===============================================================
+             FOOTER
+             =============================================================== -->
+        <footer class="site-footer">
+            <div class="ascii-rule footer-rule" aria-hidden="true">
+                +----------------------------------------------------------------------------------------------------+
+            </div>
+
+            <div class="footer-copy">
+                <span>&copy; 2026 Harrison Lynch</span>
+            </div>
+        </footer>
+
+    </div>
+</body>
+</html>

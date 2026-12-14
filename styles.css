@@ -1,0 +1,548 @@
+/* ==========================================================================
+   harrisonlyn.ch — Production Stylesheet
+   Warm Charcoal & Crimson Red terminal palette
+   ========================================================================== */
+
+:root {
+    --bg: #141312;
+    --surface: #1b1918;
+    --surface-card: rgba(27, 25, 24, 0.5);
+    --surface-panel: rgba(27, 25, 24, 0.6);
+    --terminal-bg: #100f0e;
+    --terminal-bar: #1b1917;
+    --text: #d8d3c8;
+    --muted: #8c857b;
+    --border: #3d3833;
+    --accent: #e05252;
+    --accent-hover: #ff7b7b;
+    --secondary: #c96a5b;
+    --bright: #f5f2eb;
+    --glow: rgba(224, 82, 82, 0.35);
+    --scanline: rgba(0, 0, 0, 0.14);
+}
+
+/* Base Reset
+   -------------------------------------------------------------------------- */
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+    -webkit-text-size-adjust: 100%;
+}
+
+body {
+    margin: 0;
+    background-color: var(--bg);
+    color: var(--text);
+    font-family: "Source Code Pro", ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+    font-weight: 400;
+    line-height: 1.65;
+    overflow-x: hidden;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+}
+
+h1, h2, h3, p, ul {
+    margin: 0;
+}
+
+ul {
+    padding: 0;
+    list-style: none;
+}
+
+img,
+svg {
+    display: block;
+    max-width: 100%;
+}
+
+::selection {
+    background-color: var(--accent);
+    color: var(--bg);
+}
+
+/* Accessibility
+   -------------------------------------------------------------------------- */
+.skip-link {
+    position: absolute;
+    left: -9999px;
+    top: 0.75rem;
+    z-index: 50;
+    padding: 0.5rem 0.75rem;
+    background-color: var(--surface);
+    color: var(--bright);
+    border: 1px dashed var(--accent);
+    font-size: 0.875rem;
+    text-decoration: none;
+}
+
+.skip-link:focus {
+    left: 0.75rem;
+}
+
+:focus-visible {
+    outline: 1px dashed var(--accent);
+    outline-offset: 3px;
+}
+
+/* Layout Container
+   -------------------------------------------------------------------------- */
+.site-container {
+    max-width: 56rem;
+    margin-inline: auto;
+    padding: 2rem 1rem;
+}
+
+@media (min-width: 640px) {
+    .site-container {
+        padding: 3rem 2rem;
+    }
+}
+
+/* Header & Navigation
+   -------------------------------------------------------------------------- */
+.site-header {
+    margin-bottom: 3rem;
+}
+
+.ascii-rule {
+    color: var(--muted);
+    font-size: 0.75rem;
+    line-height: 1rem;
+    overflow: hidden;
+    white-space: nowrap;
+    user-select: none;
+}
+
+.ascii-rule--top {
+    margin-bottom: 1rem;
+}
+
+.ascii-rule--bottom {
+    margin-top: 1rem;
+}
+
+@media (min-width: 640px) {
+    .ascii-rule {
+        font-size: 0.875rem;
+        line-height: 1.25rem;
+    }
+}
+
+.header-bar {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    padding-block: 0.25rem;
+}
+
+@media (min-width: 640px) {
+    .header-bar {
+        flex-direction: row;
+        align-items: center;
+        justify-content: space-between;
+    }
+}
+
+.site-title {
+    display: inline-block;
+    font-size: 1.25rem;
+    line-height: 1.75rem;
+    font-weight: 600;
+    letter-spacing: -0.025em;
+    color: var(--accent);
+    text-decoration: none;
+    text-shadow: 0 0 6px var(--glow);
+    transition: color 0.15s ease, text-shadow 0.15s ease;
+}
+
+.site-title:hover,
+.site-title:focus-visible {
+    color: var(--accent-hover);
+}
+
+@media (min-width: 640px) {
+    .site-title {
+        font-size: 1.5rem;
+        line-height: 2rem;
+    }
+}
+
+.primary-nav {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.75rem;
+    font-size: 0.875rem;
+    line-height: 1.25rem;
+}
+
+@media (min-width: 640px) {
+    .primary-nav {
+        gap: 1.25rem;
+    }
+}
+
+.nav-divider {
+    color: var(--muted);
+    user-select: none;
+}
+
+/* Terminal Links
+   -------------------------------------------------------------------------- */
+.term-link {
+    color: var(--accent);
+    text-decoration: none;
+    transition: color 0.15s ease, text-shadow 0.15s ease;
+}
+
+.term-link:hover,
+.term-link:focus-visible {
+    color: var(--accent-hover);
+    text-shadow: 0 0 8px var(--glow);
+}
+
+/* Main Content & Sections
+   -------------------------------------------------------------------------- */
+.main-content {
+    display: flex;
+    flex-direction: column;
+    gap: 3.5rem;
+}
+
+.section-heading {
+    font-size: 1rem;
+    line-height: 1.5rem;
+    font-weight: 600;
+    color: var(--bright);
+    margin-bottom: 1rem;
+}
+
+.section-heading--projects {
+    margin-bottom: 1.5rem;
+}
+
+.section-bracket {
+    color: var(--muted);
+}
+
+@media (min-width: 640px) {
+    .section-heading {
+        font-size: 1.125rem;
+        line-height: 1.75rem;
+    }
+}
+
+/* ASCII Framed Boxes
+   -------------------------------------------------------------------------- */
+.ascii-frame {
+    position: relative;
+    border: 1px dashed var(--border);
+    border-radius: 0.125rem;
+}
+
+.ascii-frame::before {
+    content: "+";
+    position: absolute;
+    top: -11px;
+    left: -5px;
+    color: var(--muted);
+    background-color: var(--bg);
+    padding: 0 2px;
+    font-size: 0.875rem;
+    line-height: 1.25rem;
+}
+
+.ascii-frame::after {
+    content: "+";
+    position: absolute;
+    bottom: -11px;
+    right: -5px;
+    color: var(--muted);
+    background-color: var(--bg);
+    padding: 0 2px;
+    font-size: 0.875rem;
+    line-height: 1.25rem;
+}
+
+.panel-box {
+    padding: 1.25rem;
+    background-color: var(--surface-panel);
+    font-size: 0.875rem;
+    line-height: 1.625;
+}
+
+@media (min-width: 640px) {
+    .panel-box {
+        padding: 1.5rem;
+        font-size: 1rem;
+        line-height: 1.65;
+    }
+}
+
+.about-copy {
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+}
+
+/* Projects Section
+   -------------------------------------------------------------------------- */
+.project-list {
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+}
+
+.project-card {
+    padding: 1rem;
+    background-color: var(--surface-card);
+    transition: border-color 0.15s ease;
+}
+
+.project-card:hover {
+    border-color: var(--muted);
+}
+
+@media (min-width: 640px) {
+    .project-card {
+        padding: 1.5rem;
+    }
+}
+
+.project-layout {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 1.5rem;
+}
+
+@media (min-width: 768px) {
+    .project-layout {
+        flex-direction: row;
+    }
+}
+
+.project-preview {
+    width: 100%;
+    flex-shrink: 0;
+}
+
+@media (min-width: 768px) {
+    .project-preview {
+        width: 40%;
+    }
+}
+
+.terminal-window {
+    border: 1px solid var(--border);
+    background-color: var(--terminal-bg);
+    border-radius: 0.125rem;
+    overflow: hidden;
+}
+
+.terminal-bar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0.25rem 0.75rem;
+    background-color: var(--terminal-bar);
+    border-bottom: 1px solid var(--border);
+    font-size: 0.6875rem;
+    line-height: 1rem;
+    color: var(--muted);
+    user-select: none;
+}
+
+.screenshot-box {
+    position: relative;
+    width: 100%;
+    aspect-ratio: 16 / 10;
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0.75rem;
+}
+
+.screenshot-box > svg {
+    width: 100%;
+    height: 100%;
+}
+
+.screenshot-box > img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.scanlines {
+    background: linear-gradient(
+        rgba(18, 16, 16, 0) 50%,
+        var(--scanline) 50%
+    );
+    background-size: 100% 4px;
+}
+
+.project-body {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 0.75rem;
+}
+
+@media (min-width: 768px) {
+    .project-body {
+        width: 60%;
+    }
+}
+
+.project-header {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 0.5rem;
+}
+
+.project-title {
+    font-size: 1rem;
+    line-height: 1.5rem;
+    font-weight: 600;
+    color: var(--bright);
+}
+
+@media (min-width: 640px) {
+    .project-title {
+        font-size: 1.125rem;
+        line-height: 1.75rem;
+    }
+}
+
+.project-bullet {
+    color: var(--secondary);
+}
+
+.project-year {
+    font-size: 0.75rem;
+    line-height: 1rem;
+    color: var(--muted);
+}
+
+.project-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    margin-top: 0.375rem;
+    font-size: 0.75rem;
+    line-height: 1rem;
+    color: var(--secondary);
+}
+
+.project-desc {
+    font-size: 0.875rem;
+    line-height: 1.5;
+    color: var(--text);
+}
+
+.project-links {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 1rem;
+    padding-top: 0.25rem;
+    font-size: 0.875rem;
+    line-height: 1.25rem;
+}
+
+.ascii-divider {
+    text-align: center;
+    color: var(--muted);
+    font-size: 0.75rem;
+    line-height: 1rem;
+    letter-spacing: 0.1em;
+    user-select: none;
+}
+
+/* Stats Section
+   -------------------------------------------------------------------------- */
+.stats-list {
+    display: flex;
+    flex-direction: column;
+    gap: 0.625rem;
+}
+
+.stat-row {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 0.5rem;
+}
+
+.stat-label {
+    color: var(--text);
+    flex-shrink: 0;
+}
+
+.stat-leader {
+    flex-grow: 1;
+    margin-inline: 0.25rem;
+    border-bottom: 1px dotted var(--border);
+}
+
+.stat-value {
+    text-align: right;
+}
+
+.stat-value--accent {
+    color: var(--accent);
+    font-weight: 600;
+}
+
+.stat-value--bright {
+    color: var(--bright);
+}
+
+/* Footer
+   -------------------------------------------------------------------------- */
+.site-footer {
+    margin-top: 4rem;
+    padding-top: 1.5rem;
+}
+
+.footer-rule {
+    margin-bottom: 1.5rem;
+}
+
+.footer-copy {
+    font-size: 0.75rem;
+    line-height: 1rem;
+    color: var(--muted);
+}
+
+@media (min-width: 640px) {
+    .footer-copy {
+        font-size: 0.875rem;
+        line-height: 1.25rem;
+    }
+}
+
+/* Reduced Motion
+   -------------------------------------------------------------------------- */
+@media (prefers-reduced-motion: reduce) {
+    html {
+        scroll-behavior: auto;
+    }
+
+    .site-title,
+    .term-link,
+    .project-card {
+        transition: none;
+    }
+}
