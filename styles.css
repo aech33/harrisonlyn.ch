@@ -18,6 +18,8 @@
     --secondary: #c96a5b;
     --bright: #f5f2eb;
     --glow: rgba(224, 82, 82, 0.35);
+    --aoc-gold: #ffff66;
+    --aoc-glow: rgba(255, 255, 102, 0.7);
     --scanline: rgba(0, 0, 0, 0.14);
 }
 
@@ -302,11 +304,6 @@ svg {
 .project-card {
     padding: 1rem;
     background-color: var(--surface-card);
-    transition: border-color 0.15s ease;
-}
-
-.project-card:hover {
-    border-color: var(--muted);
 }
 
 @media (min-width: 640px) {
@@ -509,6 +506,12 @@ svg {
     color: var(--bright);
 }
 
+.stat-value--aoc {
+    color: var(--aoc-gold);
+    font-weight: 600;
+    text-shadow: 0 0 6px var(--aoc-glow), 0 0 12px rgba(255, 255, 102, 0.3);
+}
+
 /* Footer
    -------------------------------------------------------------------------- */
 .site-footer {
@@ -541,8 +544,7 @@ svg {
     }
 
     .site-title,
-    .term-link,
-    .project-card {
+    .term-link {
         transition: none;
     }
 }
